@@ -1,3 +1,12 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Контур БФТ v1 (Temporal + Gitea + `claude -p`) выключен: юниты `bft-webhook`/`bft-worker` остановлены, агент `issue-agents` выведен 23.11.2026 (ADR 0018 poh-hermes-bridge).
+>
+> **Куда смотреть теперь:**
+> - [poh-bft-writer](https://github.com/po-helper-org/poh-bft-writer) — навык и генератор БФТ
+> - [poh-widget-bft](https://github.com/po-helper-org/poh-widget-bft) — БФТ в Element, бот @bft
+> - [poh-cortex](https://github.com/po-helper-org/poh-cortex) — сверка с OKR и портал БФТ
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # Коробка БФТ — автономная проработка требований (Temporal + Gitea + GLM)
 
 Сервис берёт запрос в Inbox и сам доводит его до **БФТ** (бизнес-функциональных требований), затем до **СТ**
